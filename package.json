@@ -1,6 +1,6 @@
 {
   "name": "@angular/language-service",
-  "version": "20.3.35+sha-1611338",
+  "version": "20.3.36+sha-082a73e",
   "description": "Angular - language services",
   "main": "./index.js",
   "typings": "./index.d.ts",
