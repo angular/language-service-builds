@@ -6,7 +6,6 @@
  * found in the LICENSE file at https://angular.dev/license
  */
 import { AST, Call, SafeCall, TmplAstBoundAttribute, TmplAstBoundEvent, TmplAstElement, TmplAstNode, TmplAstTemplate, TmplAstTextAttribute } from '@angular/compiler';
-import tss from 'typescript';
 /**
  * Contextual information for a target position within the template.
  */
@@ -127,16 +126,3 @@ export interface TwoWayBindingContext {
  * @param position target cursor position
  */
 export declare function getTargetAtPosition(template: TmplAstNode[], position: number): TemplateTarget | null;
-/**
- * A tcb nodes for the template at a given position, include the tcb node of the template.
- */
-interface TcbNodesInfoForTemplate {
-    componentTcbNode: tss.Node;
-    nodes: tss.Node[];
-}
-/**
- * Return the nodes in `TCB` of the node at the specified cursor `position`.
- *
- */
-export declare function getTcbNodesOfTemplateAtPosition(templateNodes: TmplAstNode[], position: number, tcb: tss.Node): TcbNodesInfoForTemplate | null;
-export {};
